@@ -1,0 +1,15 @@
+size: 352
+beta: 2.0
+rot90_prob: 0.50
+ep_weight: 1.2
+deg_prob: 0.15
+scales: [288, 352, 416]
+batch_size: 32
+steps: 10000
+lr_encoder: 0.00003
+lr_head: 0.0003
+warmup: 500
+min_lr: 0.000001
+wd: 0.01
+ema: 0.996
+deep: [1.0, 0.4, 0.2]

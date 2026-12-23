@@ -1,0 +1,14 @@
+in_channels: 7
+alpha_max: 0.95
+tau_cut: 0.30
+lambda_cut: 0.5
+fp_noise: 0.15
+fn_noise: 0.15
+clip_len: 16
+batch_size: 4
+steps: 2500
+ema: 0.996
+warmup: 200
+lr: 0.0003
+wd: 0.01
+cut_prob: 0.30

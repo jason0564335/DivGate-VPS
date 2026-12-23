@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "DivGate-VPS"
+version = "1.0.0"
+description = "Disagreement-Weighted Pseudo-Labeling and Bounded Causal Gating for Semi-Supervised Video Polyp Segmentation"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {file = "LICENSE"}
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["divgate_vps*"]
+
+[tool.setuptools.package-data]
+"divgate_vps.data" = ["clip_order.json", "image_index.sha256"]
